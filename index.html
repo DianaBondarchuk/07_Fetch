@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GitHub User Info</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Search GitHub user</h2>
+
+<div class="search">
+    <input type="text" id="username" placeholder="Search login">
+    <button id="searchBtn">Search</button>
+</div>
+
+<div id="userCard" class="card hidden">
+    <div class="avatar">
+        <img id="avatar" src="" alt="avatar">
+    </div>
+
+    <div class="info">
+        <div class="row">
+            <span>Url to github:</span>
+            <a id="profileUrl" href="#" target="_blank"></a>
+        </div>
+        <div class="row">
+            <span>Blog:</span>
+            <a id="blog" href="#" target="_blank"></a>
+        </div>
+        <div class="row">
+            <span>City:</span>
+            <span id="location"></span>
+        </div>
+        <div class="row">
+            <span>Email:</span>
+            <span id="email"></span>
+        </div>
+        <div class="row">
+            <span>Followers:</span>
+            <span id="followers"></span>
+            <span class="right">Following:</span>
+            <span id="following"></span>
+        </div>
+        <div class="row">
+            <span>Name:</span>
+            <span id="name"></span>
+        </div>
+        <div class="row">
+            <span>Login:</span>
+            <span id="login"></span>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
